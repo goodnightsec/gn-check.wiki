@@ -23,6 +23,6 @@ GitHub UI.
 - [Configuration](Configuration) — environment variables
 - [Authentication](Authentication) — OIDC/BFF, sessions, service accounts, mTLS
 - [First-run bootstrap](First-run-bootstrap)
-- [Operations](Operations) — targets, templates, policies, schedules, scanner fleet
+- [Operations](Operations) — targets, templates, policies, schedules, scanner fleet, scan email
 - [Findings and data](Findings-and-data) — lifecycle, exports, audit, backups, upgrades
 - [Troubleshooting](Troubleshooting)
