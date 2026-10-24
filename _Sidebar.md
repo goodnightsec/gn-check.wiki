@@ -11,6 +11,6 @@
 
 **In the repository**
 
-- [Architecture](https://github.com/Nikolasel/nuclei-security-center/blob/main/docs/ARCHITECTURE.md)
-- [API reference](https://github.com/Nikolasel/nuclei-security-center/blob/main/docs/API.md)
-- [Development](https://github.com/Nikolasel/nuclei-security-center/blob/main/docs/DEVELOPMENT.md)
+- [Architecture](https://github.com/goodnightsec/gn-check/blob/main/docs/ARCHITECTURE.md)
+- [API reference](https://github.com/goodnightsec/gn-check/blob/main/docs/API.md)
+- [Development](https://github.com/goodnightsec/gn-check/blob/main/docs/DEVELOPMENT.md)

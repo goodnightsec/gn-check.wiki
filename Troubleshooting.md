@@ -3,15 +3,15 @@
 ## Reporting the running version
 
 Sign in and open the account menu. The line under the email and roles is the backend that is
-actually running: a release shows `v0.5.0-beta (3beec52)`, an untagged build shows `dev (3beec52)`,
+actually running: a release shows `v0.5.0 (3beec52)`, an untagged build shows `dev (3beec52)`,
 and a build with no commit shows `dev (unknown)`. A local `docker compose up --build`
 stamps the checkout HEAD when `GIT_COMMIT` is unset, so that image shows `dev` plus
 the short SHA. Pass `GIT_COMMIT=$(git rev-parse HEAD)` to override it, and set
 `VERSION_TAG` only when reproducing a tagged release. Hover that line for the full
 commit, or click it to copy the commit. `GET /api/version` and the `version` / `tag` / `commit` fields on the startup
 `backend listening` log use the same values. Include that string when reporting a problem. The menu
-string keeps the git tag's leading `v`; GHCR image tags strip it (`v0.4.2-beta` is pulled as
-`0.4.2-beta`).
+string keeps the git tag's leading `v`; GHCR image tags strip it (`v0.5.0` is pulled as
+`0.5.0`).
 
 | Symptom | Meaning / action |
 |---|---|
@@ -37,4 +37,4 @@ string keeps the git tag's leading `v`; GHCR image tags strip it (`v0.4.2-beta` 
 | Object upload logs warnings but scan completes | Archival is best-effort by design; repair endpoint/credentials/bucket policy and test a new scan. |
 | A finding does not auto-mitigate | Confirm a later complete scan ran the same template and request-trace evidence reached the same normalized host:port without skipped ingest. Missing coverage fails closed. |
 
-For HTTP status codes and request/response shapes, continue with the [API reference](https://github.com/Nikolasel/nuclei-security-center/blob/main/docs/API.md).
+For HTTP status codes and request/response shapes, continue with the [API reference](https://github.com/goodnightsec/gn-check/blob/main/docs/API.md).

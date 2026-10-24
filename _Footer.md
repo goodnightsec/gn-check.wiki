@@ -1,1 +1,1 @@
-Published from [`docs/admin/`](https://github.com/Nikolasel/nuclei-security-center/tree/main/docs/admin) in the repository. Edit those files in a pull request; this wiki is overwritten on every push to `main` and on every `v*` version tag.
+Published from [`docs/admin/`](https://github.com/goodnightsec/gn-check/tree/main/docs/admin) in the repository. Edit those files in a pull request; this wiki is overwritten on every push to `main` and on every `v*` version tag.
