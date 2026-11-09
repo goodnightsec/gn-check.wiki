@@ -9,6 +9,10 @@
 - [Findings and data](Findings-and-data)
 - [Troubleshooting](Troubleshooting)
 
+**Single sign-on**
+
+- [Keycloak](SSO-Keycloak)
+
 **In the repository**
 
 - [Architecture](https://github.com/goodnightsec/gn-check/blob/main/docs/ARCHITECTURE.md)

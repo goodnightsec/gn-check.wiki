@@ -24,3 +24,7 @@ GitHub UI.
 - [Operations](Operations) — targets, templates, policies, schedules, scanner fleet, scan email
 - [Findings and data](Findings-and-data) — lifecycle, exports, audit, backups, upgrades
 - [Troubleshooting](Troubleshooting)
+
+### Single sign-on
+
+- [Keycloak](SSO-Keycloak) — production realm, client, groups, OIDC settings, role check
