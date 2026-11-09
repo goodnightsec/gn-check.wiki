@@ -28,3 +28,4 @@ GitHub UI.
 ### Single sign-on
 
 - [Keycloak](SSO-Keycloak) — production realm, client, groups, OIDC settings, role check
+- [Okta](SSO-Okta) — OIDC application, groups claim, OIDC settings, role check

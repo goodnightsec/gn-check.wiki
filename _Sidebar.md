@@ -12,6 +12,7 @@
 **Single sign-on**
 
 - [Keycloak](SSO-Keycloak)
+- [Okta](SSO-Okta)
 
 **In the repository**
 
